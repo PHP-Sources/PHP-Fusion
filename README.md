@@ -1,6 +1,6 @@
 # PHP-Fusion
 
-<img src="https://github.com/PHP-Sources/.github/raw/main/logos/php fusion2.webp" width="48" height="48" alt="PHP-Fusion">
+<img src="https://github.com/PHP-Sources/.github/raw/main/logos/php-fusion2.webp" width="48" height="48" alt="PHP-Fusion">
 
 **PHP-Fusion 9.0 RC 4** – Le CMS open source communautaire complet et mature pour créer des sites web dynamiques.
 
